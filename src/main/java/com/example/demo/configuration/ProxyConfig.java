@@ -1,4 +1,4 @@
-package com.example.demo;
+package com.example.demo.configuration;
 
 import jakarta.annotation.PostConstruct;
 import org.springframework.beans.factory.annotation.Value;
@@ -19,11 +19,11 @@ public class ProxyConfig {
     @PostConstruct
     public void setupProxy() {
         if (enabled) {
-            System.out.println("🔧 Setting SOCKS proxy: " + host + ":" + port);
+            System.out.println("Setting proxy: " + host + ":" + port);
             System.setProperty("socksProxyHost", host);
             System.setProperty("socksProxyPort", port);
         } else {
-            System.out.println("⚠️ Proxy disabled");
+            System.out.println("Proxy disabled");
         }
     }
 }

@@ -1,0 +1,14 @@
+package com.example.demo.model;
+
+public enum UserState {
+    MAIN_MENU,
+    ENTERING_NAME,
+    ENTERING_AGE,
+    ENTERING_SEX,
+    ENTERING_CITY,
+    ENTERING_DESCRIPTION,
+    ENTERING_LOOKING_FOR,
+    ENTERING_PHOTO,
+    VIEWING_PROFILES,
+    EDITING_PROFILE
+}

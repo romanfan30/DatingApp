@@ -1,5 +1,6 @@
-package com.example.demo;
+package com.example.demo.configuration;
 
+import com.example.demo.TelegramBot;
 import jakarta.annotation.PostConstruct;
 import org.springframework.context.annotation.Configuration;
 import org.telegram.telegrambots.meta.TelegramBotsApi;
